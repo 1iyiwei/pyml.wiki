@@ -34,6 +34,7 @@ Tutor
 
 = Grading =
 * Assignments (50%)
+** All digital; learn typesetting in Latex/Word
 * Final exam (50%)
 
 = Reading =
