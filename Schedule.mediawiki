@@ -1,0 +1,30 @@
+'''The schedule might change subject to class progress.'''
+
+We refer to the following books along with additional resources.
+*[https://github.com/rasbt/python-machine-learning-book PML]: Python Machine Learning, by Sebastian Raschka
+** Key ideas and code
+*[http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/ IML]:  Introduction to Machine Learning, by Ethem Alpaydin
+** More math and algorithm details
+
+=Introduction=
+'''Reading'''
+*PML Chapter 1
+'''Coding'''
+*Install anaconda, git
+*Review python
+
+=Simple neurons=
+'''Reading'''
+*PML Chapter 2
+*IML Chapter 10.1-10.4, linear discrimination
+
+=Support vector machines=
+'''Reading'''
+*PML Chapter 3
+*IML Chapter 13
+*[http://www.eric-kim.net/eric-kim-net/posts/1/kernel_trick.html The kernel trick]
+
+=Decision trees=
+'''Reading'''
+*PML Chapter 3
+*IML Chapter 9 up to 9.2.1 (classification trees)
