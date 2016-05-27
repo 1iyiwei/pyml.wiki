@@ -29,6 +29,7 @@ Tutor
 * Tools
 ** [http://scikit-learn.org/ scikit-learn]
 ** [https://www.continuum.io/anaconda Anaconda]
+** [http://jupyter-notebook-beginner-guide.readthedocs.io/ Jupyter/IPython Notebook]
 ** git
 
 = Grading =
