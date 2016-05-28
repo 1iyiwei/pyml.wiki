@@ -27,4 +27,8 @@ We refer to the following books along with additional resources.
 =Decision trees=
 '''Reading'''
 *PML Chapter 3
-*IML Chapter 9 up to 9.2.1 (classification trees)
+*IML Chapter 9
+
+=K-nearest neighbors=
+'''Reading'''
+*PML Chapter 3
