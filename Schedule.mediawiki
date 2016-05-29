@@ -32,3 +32,7 @@ We refer to the following books along with additional resources.
 =K-nearest neighbors=
 '''Reading'''
 *PML Chapter 3
+
+=Data pre-processing=
+'''Reading'''
+*PML Chapter 4
