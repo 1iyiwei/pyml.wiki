@@ -36,3 +36,8 @@ We refer to the following books along with additional resources.
 =Data pre-processing=
 '''Reading'''
 *PML Chapter 4
+
+=Dimensionality Reduction=
+'''Reading'''
+*PML Chapter 5
+*IML Chapter 6
