@@ -38,7 +38,11 @@ We refer to the following books along with additional resources.
 *PML Chapter 4
 *IML Chapter 6.2
 
-=Dimensionality Reduction=
+=Dimensionality reduction=
 '''Reading'''
 *PML Chapter 5
 *IML Chapter 6.3, 6.6, 13.12
+
+=Model evaluation and tuning=
+'''Reading'''
+*PML Chapter 6
