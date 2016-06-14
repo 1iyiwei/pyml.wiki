@@ -46,3 +46,8 @@ We refer to the following books along with additional resources.
 =Model tuning and evaluation=
 '''Reading'''
 *PML Chapter 6
+
+=Ensemble learning=
+'''Reading'''
+*PML Chapter 7
+*IML Chapter 17
