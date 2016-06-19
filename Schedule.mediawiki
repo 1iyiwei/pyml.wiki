@@ -55,3 +55,7 @@ We refer to the following books along with additional resources.
 =Case study: sentiment analysis=
 '''Reading'''
 *PML Chapter 8
+
+=Regression analysis=
+'''Reading'''
+*PML Chapter 10
