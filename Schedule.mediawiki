@@ -59,3 +59,9 @@ We refer to the following books along with additional resources.
 =Regression analysis=
 '''Reading'''
 *PML Chapter 10
+
+=Clustering analysis=
+
+=Neural networks=
+
+=Reinforcement learning=
