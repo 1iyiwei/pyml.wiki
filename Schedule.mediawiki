@@ -61,7 +61,12 @@ We refer to the following books along with additional resources.
 *PML Chapter 10
 
 =Clustering analysis=
+'''Reading'''
+*PML Chapter 11
+*IML Chapter 7
 
 =Neural networks=
+'''Reading'''
+* [http://neuralnetworksanddeeplearning.com/ neural network and deep learning]
 
 =Reinforcement learning=
