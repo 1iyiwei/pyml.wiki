@@ -67,6 +67,6 @@ We refer to the following books along with additional resources.
 
 =Neural networks=
 '''Reading'''
-* [http://neuralnetworksanddeeplearning.com/ neural network and deep learning]
+* [http://neuralnetworksanddeeplearning.com/ Neural networks and deep learning]
 
 =Reinforcement learning=
