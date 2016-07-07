@@ -9,7 +9,7 @@ We refer to the following books along with additional resources.
 =Introduction=
 '''Reading'''
 *PML Chapter 1
-*IML Chapter 1, 2
+*IML Chapter 1
 
 '''Coding'''
 *Install anaconda, git
