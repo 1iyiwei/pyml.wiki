@@ -68,6 +68,7 @@ We refer to the following books along with additional resources.
 =Neural networks=
 '''Reading'''
 *PML Chapter 12
+*IML Chapter 11
 * [http://neuralnetworksanddeeplearning.com/ Neural networks and deep learning]
 
 =Reinforcement learning=
