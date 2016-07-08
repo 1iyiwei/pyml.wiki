@@ -23,7 +23,7 @@ We refer to the following books along with additional resources.
 =Support vector machines=
 '''Reading'''
 *PML Chapter 3
-*IML Chapter 13
+*IML Chapter 13-1 to 13.7
 *[http://www.eric-kim.net/eric-kim-net/posts/1/kernel_trick.html The kernel trick]
 
 =Decision trees=
