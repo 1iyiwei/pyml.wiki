@@ -2,11 +2,11 @@ Comp3314 - Machine Learning
 
 = Information =
 Time
-* TBD
+* Tue 16:30-18:20
+* Fri 17:30-18:20
 
 Place
-* CBA - for lectures
-* HW 311 & 312 - for tutorials
+* CBA
 
 Mediums
 * [http://moodle.hku.hk/course/view.php?id=35642 Moodle]
