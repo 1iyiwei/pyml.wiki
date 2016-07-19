@@ -13,10 +13,10 @@ Mediums
 ** If you are not enrolled in the class, you can still access as a guest. Just go to [http://www.cs.hku.hk/programme/courses-offered.jsp here], click the link "COMP3314", click "Non-enrolled student", and then login with your HKU Portal account.
 
 Prof
-* [Li-Yi WEI]
+* Li-Yi WEI
 
 Tutor
-* [Mengqi Peng]
+* Mengqi PENG
 
 = Prerequisite =
 * Math
