@@ -72,6 +72,6 @@ We refer to the following books along with additional resources.
 *PML Chapter 12
 *IML Chapter 11
 * [http://neuralnetworksanddeeplearning.com/ Neural networks and deep learning]
-* [https://www.quora.com/Is-TensorFlow-better-than-other-leading-libraries-such-as-Torch-Theano machine learning libraries]
+* [https://www.quora.com/Is-TensorFlow-better-than-other-leading-libraries-such-as-Torch-Theano Machine learning libraries]
 
 =Reinforcement learning=
