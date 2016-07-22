@@ -1,7 +1,7 @@
 '''The schedule might change subject to class progress.'''
 
 We refer to the following books along with additional resources.
-*[https://github.com/rasbt/python-machine-learning-book PML]: Python Machine Learning, by Sebastian Raschka
+*[https://github.com/1iyiwei/pyml PML]: Python Machine Learning, by Sebastian Raschka
 ** Key ideas and code
 *[http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/ IML]:  Introduction to Machine Learning, by Ethem Alpaydin
 ** More math and algorithm details
