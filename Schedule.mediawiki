@@ -79,3 +79,5 @@ We refer to the following books along with additional resources.
 * [https://www.quora.com/Is-TensorFlow-better-than-other-leading-libraries-such-as-Torch-Theano Machine learning libraries]
 
 =Reinforcement learning=
+'''Reading'''
+*IML Chapter 18
