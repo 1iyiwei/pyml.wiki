@@ -8,12 +8,13 @@ We refer to the following books along with additional resources.
 
 =Introduction=
 '''Reading'''
-*PML Chapter 1
-*IML Chapter 1
+* [Slides](https://github.com/1iyiwei/pyml/blob/master/code/ch01/ch01.ipynb)
+* PML Chapter 1
+* IML Chapter 1
 
 '''Coding'''
-*Install anaconda, git
-*Review/learn python, ipynb
+* Install anaconda, git
+* Review/learn python, ipynb
 
 '''Assignment'''
 * ipynb for sorting
