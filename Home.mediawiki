@@ -34,7 +34,7 @@ Tutor
 
 = Grading =
 * Assignments (50%)
-** All digital; learn typesetting in Latex/Word
+** All digital via ipynb to put everything (text, math, code, image) in one place
 * Final exam (50%)
 
 = Reading =
