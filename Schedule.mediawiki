@@ -17,7 +17,8 @@ We refer to the following books along with additional resources.
 * Review/learn python, ipynb
 
 '''Assignment'''
-* ipynb for sorting
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/sort.ipynb ipynb for sorting]
+
 =Simple neurons=
 '''Reading'''
 *PML Chapter 2
