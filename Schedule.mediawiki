@@ -13,8 +13,10 @@ We refer to the following books along with additional resources.
 
 '''Coding'''
 *Install anaconda, git
-*Review python
+*Review/learn python, ipynb
 
+'''Assignment'''
+* ipynb for sorting
 =Simple neurons=
 '''Reading'''
 *PML Chapter 2
