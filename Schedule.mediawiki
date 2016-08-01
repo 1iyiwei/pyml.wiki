@@ -8,7 +8,7 @@ We refer to the following books along with additional resources.
 
 =Introduction=
 '''Reading'''
-* [../../blob/master/code/ch01/ch01.ipynb Slides]
+* [https://github.com/1iyiwei/pyml/blob/master/code/ch01/ch01.ipynb Slides]
 * PML Chapter 1
 * IML Chapter 1
 
