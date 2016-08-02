@@ -20,7 +20,7 @@ We refer to the following books along with additional resources.
 '''Assignment'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/sort.ipynb ipynb for sorting]
 
-=Simple neurons=
+=Linear perceptron=
 '''Reading'''
 *PML Chapter 2
 *IML Chapter 10.1-10.4, linear discrimination
