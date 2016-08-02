@@ -15,7 +15,7 @@ We refer to the following books along with additional resources.
 '''Coding'''
 * Install anaconda, git
 * Review/learn python, ipynb
-* See [https://github.com/1iyiwei/pyml/tree/master/code/ch01 README.md] for quick instructions.
+* See [https://github.com/1iyiwei/pyml/blob/master/code/ch01/README.md README.md] for quick instructions.
 
 '''Assignment'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/sort.ipynb ipynb for sorting]
