@@ -26,6 +26,9 @@ We refer to the following books along with additional resources.
 *PML Chapter 2
 *IML Chapter 10.1-10.4, linear discrimination
 
+'''Assignment'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch02/ex02.ipynb ex02]
+
 =Bayesian estimation=
 '''Reading'''
 *IMP Chapter 3-4
