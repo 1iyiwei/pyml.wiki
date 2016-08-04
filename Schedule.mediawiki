@@ -22,7 +22,7 @@ We refer to the following books along with additional resources.
 
 =Linear perceptron=
 '''Reading'''
-* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/ch02.ipynb Slides]
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch02/ch02.ipynb Slides]
 *PML Chapter 2
 *IML Chapter 10.1-10.4, linear discrimination
 
