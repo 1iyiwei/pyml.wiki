@@ -18,7 +18,7 @@ We refer to the following books along with additional resources.
 * See [https://github.com/1iyiwei/pyml/blob/master/code/ch01/README.md README.md] for quick instructions.
 
 '''Assignment'''
-* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/ex01.ipynb warmup]
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/ex01.ipynb ex01]
 
 =Linear perceptron=
 '''Reading'''
