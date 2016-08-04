@@ -19,6 +19,9 @@ Tutor
 * Mengqi PENG
 
 = Prerequisite =
+
+I personally would not enforce prerequisites, and believe the best way to judge whether you are ready to take this course is to look at the course materials, in particular the [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/ex01.ipynb first assignment], which will be due within the first week of the semester to facilitate add/drop.
+
 * Math
 ** Calculus
 ** Linear Algebra
