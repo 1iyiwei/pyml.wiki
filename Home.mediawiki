@@ -37,7 +37,7 @@ I personally would not enforce prerequisites, and believe the best way to judge 
 
 = Grading =
 * Assignments (50%)
-** all digital via ipynb to put everything (text, math, code, image) in one place
+** all digital via ipynb to put everything (text, math, code, data, image, etc.) in one place
 * Final exam (50%)
 
 = Reading =
