@@ -1,6 +1,6 @@
 Comp3314 - Machine Learning
 
-= Information =
+= Information (autumn semester 2016) =
 Time
 * Tue 16:30-18:20
 * Fri 17:30-18:20
@@ -12,21 +12,21 @@ Mediums
 * [http://moodle.hku.hk/course/view.php?id=35642 Moodle]
 ** If you are not enrolled in the class, you can still access as a guest. Just go to [http://www.cs.hku.hk/programme/courses-offered.jsp here], click the link "COMP3314", click "Non-enrolled student", and then login with your HKU Portal account.
 
+Tutor (i.e. the real boss who grades your stuff)
+* Mengqi PENG
+
 Prof
 * Li-Yi WEI
-
-Tutor
-* Mengqi PENG
 
 = Prerequisite =
 
 I personally would not enforce prerequisites, and believe the best way to judge whether you are ready to take this course is to look at the course materials, in particular the first assignment, which will be due within the first week of the semester to facilitate add/drop.
 
 * Math
-** Calculus
-** Linear Algebra
-** Probability
-** Optimization
+** calculus
+** linear algebra
+** probability
+** optimization
 * Coding
 ** [http://sebastianraschka.com/blog/2015/why-python.html python] [[http://i.imgur.com/KY35Juv.png]]
 * Tools
@@ -37,7 +37,7 @@ I personally would not enforce prerequisites, and believe the best way to judge 
 
 = Grading =
 * Assignments (50%)
-** All digital via ipynb to put everything (text, math, code, image) in one place
+** all digital via ipynb to put everything (text, math, code, image) in one place
 * Final exam (50%)
 
 = Reading =
