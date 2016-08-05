@@ -28,11 +28,11 @@ I personally would not enforce prerequisites, and believe the best way to judge 
 ** Probability
 ** Optimization
 * Coding
-** [http://sebastianraschka.com/blog/2015/why-python.html Python] [[http://i.imgur.com/KY35Juv.png]]
+** [http://sebastianraschka.com/blog/2015/why-python.html python] [[http://i.imgur.com/KY35Juv.png]]
 * Tools
-** [http://scikit-learn.org/ scikit-learn]
-** [https://www.continuum.io/anaconda Anaconda]
-** [http://jupyter-notebook-beginner-guide.readthedocs.io/ Jupyter/IPython Notebook]
+** [https://www.continuum.io/anaconda anaconda]
+*** [http://scikit-learn.org/ scikit-learn]
+*** [http://jupyter-notebook-beginner-guide.readthedocs.io/ ipynb]
 ** git
 
 = Grading =
