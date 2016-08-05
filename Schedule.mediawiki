@@ -33,6 +33,10 @@ We refer to the following books along with additional resources.
 '''Reading'''
 *IMP Chapter 3-4
 
+=Logistic regression=
+'''Reading'''
+*PML Chapter 3
+
 =Support vector machines=
 '''Reading'''
 *PML Chapter 3
