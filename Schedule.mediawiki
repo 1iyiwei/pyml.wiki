@@ -53,6 +53,7 @@ We refer to the following books along with additional resources.
 
 =K-nearest neighbors=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch03/ch03.ipynb Slides]
 *PML Chapter 3
 
 =Data pre-processing=
