@@ -29,10 +29,6 @@ We refer to the following books along with additional resources.
 '''Assignment'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch02/ex02.ipynb ex02]
 
-=Bayesian estimation=
-'''Reading'''
-*IMP Chapter 3-4
-
 =Logistic regression=
 '''Reading'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch03/ch03.ipynb Slides]
@@ -55,6 +51,10 @@ We refer to the following books along with additional resources.
 '''Reading'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch03/ch03.ipynb Slides]
 *PML Chapter 3
+
+=Bayesian estimation=
+'''Reading'''
+*IML Chapter 3, 4.1-4.3
 
 =Data pre-processing=
 '''Reading'''
