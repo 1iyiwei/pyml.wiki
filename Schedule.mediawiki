@@ -54,7 +54,7 @@ We refer to the following books along with additional resources.
 
 =Bayesian estimation=
 '''Reading'''
-*IML Chapter 3, 4.1-4.3
+*IML Chapter 3, 4.1-4.4
 
 =Data pre-processing=
 '''Reading'''
