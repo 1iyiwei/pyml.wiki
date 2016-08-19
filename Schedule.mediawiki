@@ -54,6 +54,7 @@ We refer to the following books along with additional resources.
 
 =Bayesian estimation=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch03/bayes.ipynb Slides]
 *IML Chapter 3, 4.1-4.4
 
 =Data pre-processing=
