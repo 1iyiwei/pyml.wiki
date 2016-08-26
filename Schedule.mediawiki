@@ -59,6 +59,7 @@ We refer to the following books along with additional resources.
 
 =Data pre-processing=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch04/ch04.ipynb Slides]
 *PML Chapter 4
 *IML Chapter 6.2
 
