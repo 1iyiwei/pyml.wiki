@@ -65,6 +65,7 @@ We refer to the following books along with additional resources.
 
 =Dimensionality reduction=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch05/ch05.ipynb Slides]
 *PML Chapter 5
 *IML Chapter 6.3, 6.6, 13.12
 
