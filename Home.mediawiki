@@ -17,7 +17,7 @@ Tutor (i.e. the real boss who grades your stuff)
 Prof
 * Li-Yi WEI
 
-Please use the Moodle discussion board for general questions, and email us only for private matters.
+For faster response, please use the Moodle discussion board for general questions, and email us (c3314 at cs.hku.hk) only for personal matters. 
 
 = Prerequisite =
 
