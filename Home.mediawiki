@@ -21,7 +21,7 @@ For faster response, please use the Moodle discussion board for general question
 
 = Prerequisite =
 
-I personally would not enforce prerequisites, and believe the best way to judge whether you are ready to take this course is to look at the [https://github.com/1iyiwei/pyml/wiki/Schedule materials], in particular the first assignment, which will be due within the first week of the semester to facilitate add/drop.
+I personally would not enforce prerequisites, and believe the best way to judge whether you are ready to take this course is to look at the [https://github.com/1iyiwei/pyml/wiki/Schedule materials], in particular the first assignment, which will be available within the first week of the semester to facilitate add/drop.
 
 * Math
 ** calculus
