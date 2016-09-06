@@ -1,4 +1,11 @@
 '''The schedule might change subject to class progress.'''
+{| style= border="1"
+|-
+| week || (Fri) 5:30pm - 6:20pm || (Tue) 4:30pm - 6:20pm
+|-
+| 1 || (Sep 2) introduction || (Sep 6) linear perceptron
+|}
+
 
 We refer to the following books along with additional resources.
 *[https://github.com/1iyiwei/pyml PML]: Python Machine Learning, by Sebastian Raschka
