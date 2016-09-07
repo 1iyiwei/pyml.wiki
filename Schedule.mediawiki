@@ -78,6 +78,7 @@ We refer to the following books along with additional resources.
 
 =Model tuning and evaluation=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch06/ch06.ipynb Slides]
 *PML Chapter 6
 
 =Ensemble learning=
