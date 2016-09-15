@@ -6,6 +6,8 @@
 | 1 || (Sep 2) introduction || (Sep 6) linear perceptron
 |-
 | 2 || (Sep 9) logistic regression || (Sep 13) multi-class, support vector machines
+|-
+| 3 || (Sep 16) holiday no class ||
 |}
 
 
