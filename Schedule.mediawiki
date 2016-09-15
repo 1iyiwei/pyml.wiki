@@ -89,7 +89,7 @@ We refer to the following books along with additional resources.
 =Ensemble learning=
 '''Reading'''
 *PML Chapter 7
-*IML Chapter 17.4, 17.6, 17.7
+*IML Chapter 17.1-17.7
 
 =Case study: sentiment analysis=
 '''Reading'''
