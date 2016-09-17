@@ -88,7 +88,7 @@ We refer to the following books along with additional resources.
 
 =Ensemble learning=
 '''Reading'''
-[http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch07/ch07.ipynb Slides]
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch07/ch07.ipynb Slides]
 *PML Chapter 7
 *IML Chapter 17.1-17.7
 
