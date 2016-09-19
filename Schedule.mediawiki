@@ -94,6 +94,7 @@ We refer to the following books along with additional resources.
 
 =Case study: sentiment analysis=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch08/ch08.ipynb Slides]
 *PML Chapter 8
 
 =Regression analysis=
