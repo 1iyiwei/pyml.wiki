@@ -9,7 +9,7 @@
 |-
 | 3 || (Sep 16) holiday no class || (Sep 20) decision trees
 |-
-| 4 || (Sep 23) review math stuff || (Sep 27) KNN, Bayesian
+| 4 || (Sep 23) review || (Sep 27) KNN, Bayesian
 |-
 | 8 || (Oct 28) Info day, no class ||
 |}
@@ -26,6 +26,9 @@ We refer to the following books along with additional resources.
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/ch01.ipynb Slides]
 * PML Chapter 1
 * IML Chapter 1
+
+'''Math'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/bonus/review.ipynb Slides]
 
 '''Coding'''
 * Install anaconda, git
