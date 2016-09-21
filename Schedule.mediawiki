@@ -7,7 +7,9 @@
 |-
 | 2 || (Sep 9) logistic regression || (Sep 13) multi-class, support vector machines
 |-
-| 3 || (Sep 16) holiday no class || decision trees
+| 3 || (Sep 16) holiday no class || (Sep 20) decision trees
+|-
+| 4 || (Sep 23) review math stuff || (Sep 27) KNN, Bayesian
 |-
 | 8 || (Oct 28) Info day, no class ||
 |}
