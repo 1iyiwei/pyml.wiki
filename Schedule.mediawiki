@@ -12,6 +12,7 @@
 | 4 || (Sep 23) review: calculus, optimization || (Sep 27) KNN, Bayesian
 |-
 | 5 || (Sep 30) review: probability || 
+|-
 | 8 || (Oct 28) Info day, no class ||
 |}
 
