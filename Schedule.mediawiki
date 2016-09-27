@@ -9,8 +9,9 @@
 |-
 | 3 || (Sep 16) holiday no class || (Sep 20) decision trees
 |-
-| 4 || (Sep 23) review || (Sep 27) KNN, Bayesian
+| 4 || (Sep 23) review: calculus, optimization || (Sep 27) KNN, Bayesian
 |-
+| 5 || (Sep 30) review: probability || 
 | 8 || (Oct 28) Info day, no class ||
 |}
 
