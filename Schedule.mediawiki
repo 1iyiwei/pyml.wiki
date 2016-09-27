@@ -111,6 +111,7 @@ We refer to the following books along with additional resources.
 
 =Regression analysis=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch10/ch10.ipynb Slides]
 *PML Chapter 10
 
 =Clustering analysis=
