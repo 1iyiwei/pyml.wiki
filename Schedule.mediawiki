@@ -38,7 +38,7 @@ We refer to the following books along with additional resources.
 * See [https://github.com/1iyiwei/pyml/blob/master/code/ch01/README.md README.md] for quick instructions.
 
 '''Assignment'''
-* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/ex01.ipynb ex01] due Sep 16 2016
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch01/ex01.ipynb ex01] - due Sep 16 2016
 
 =Linear perceptron=
 '''Reading'''
@@ -47,7 +47,7 @@ We refer to the following books along with additional resources.
 *IML Chapter 10.1-10.4, linear discrimination
 
 '''Assignment'''
-* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch02/ex02.ipynb ex02] due Sep 28 2016
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch02/ex02.ipynb ex02] - due Sep 28 2016
 
 =Logistic regression=
 '''Reading'''
@@ -78,7 +78,7 @@ We refer to the following books along with additional resources.
 * IML Chapter 3, 4.1-4.4
 
 '''Assignment'''
-* ex03
+* ex03 - due Oct 19 2016
 * only the first two assignments are under github for public domain reference; the rest would be available under Moodle
  
 =Data pre-processing=
