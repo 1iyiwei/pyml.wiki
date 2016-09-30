@@ -13,6 +13,8 @@
 |-
 | 5 || (Sep 30) review: probability || 
 |-
+| 7 || (Oct 14) review: common assignment mistakes and questions ||  
+|-
 | 8 || (Oct 28) Info day, no class ||
 |}
 
