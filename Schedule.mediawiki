@@ -11,7 +11,7 @@
 |-
 | 4 || (Sep 23) review: calculus, optimization || (Sep 27) KNN, Bayesian
 |-
-| 5 || (Sep 30) review: probability || 
+| 5 || (Sep 30) review: probability ||  (Oct 4) Data pre-processing
 |-
 | 7 || (Oct 14) review: common assignment mistakes and questions ||  
 |-
