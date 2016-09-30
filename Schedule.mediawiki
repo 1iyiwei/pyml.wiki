@@ -118,6 +118,7 @@ We refer to the following books along with additional resources.
 
 =Clustering analysis=
 '''Reading'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch11/ch11.ipynb Slides]
 *PML Chapter 11
 *IML Chapter 7.3, 7.7, 7.8
 
