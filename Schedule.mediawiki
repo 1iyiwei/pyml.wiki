@@ -13,6 +13,8 @@
 |-
 | 5 || (Sep 30) review: probability ||  (Oct 4) Data pre-processing
 |-
+| 6 || (Oct 7) Dimensionality reduction || (Oct 11) Dimensionality reduction
+|-
 | 7 || (Oct 14) review: common assignment mistakes and questions ||  
 |-
 | 8 || (Oct 28) Info day, no class ||
