@@ -120,10 +120,12 @@ We refer to the following books along with additional resources.
 *IML Chapter 7.3, 7.7, 7.8
 
 =Neural networks=
+'''Slides'''
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch12/ch12.ipynb ch12]
+* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch13/ch13.ipynb ch13]
 '''Reading'''
-* [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch12/ch12.ipynb Slides]
-*PML Chapter 12
-*IML Chapter 11
+* PML Chapter 12, 13
+* IML Chapter 11
 * [http://neuralnetworksanddeeplearning.com/ Neural networks and deep learning]
 
 =Case study: sentiment analysis=
