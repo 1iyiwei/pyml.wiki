@@ -97,6 +97,9 @@ We refer to the following books along with additional resources.
 *PML Chapter 5
 *IML Chapter 6.3, 6.6, 13.12
 
+'''Assignment'''
+* ex04 - due Oct 30 2016
+
 =Model tuning and evaluation=
 '''Reading'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch06/ch06.ipynb Slides]
