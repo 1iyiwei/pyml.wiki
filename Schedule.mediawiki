@@ -98,7 +98,7 @@ We refer to the following books along with additional resources.
 *IML Chapter 6.3, 6.6, 13.12
 
 '''Assignment'''
-* ex04 - due Oct 30 2016
+* ex04 - due Nov 2 2016
 
 =Model tuning and evaluation=
 '''Reading'''
