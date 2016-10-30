@@ -111,6 +111,9 @@ We refer to the following books along with additional resources.
 *PML Chapter 7
 *IML Chapter 17.1-17.7
 
+'''Assignment'''
+* ex05 - due Nov 16 2016
+
 =Regression analysis=
 '''Reading'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch10/ch10.ipynb Slides]
