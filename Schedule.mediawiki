@@ -19,7 +19,7 @@
 |-
 | 8 || (Oct 28) Info day, no class || (Nov 1) Ensemble learning 
 |-
-| 9 || (Nov 4) Ensemble learning ||
+| 9 || (Nov 4) Ensemble learning || (Nov 8) Regression analysis
 |}
 
 
