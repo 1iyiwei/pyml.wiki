@@ -18,6 +18,8 @@
 | 7 || (Oct 14) review: common assignment mistakes and questions ||  (Oct 25) Model tuning and evaluation
 |-
 | 8 || (Oct 28) Info day, no class || (Nov 1) Ensemble learning 
+|-
+| 9 || (Nov 4) Ensemble learning ||
 |}
 
 
