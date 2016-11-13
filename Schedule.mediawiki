@@ -129,6 +129,9 @@ We refer to the following books along with additional resources.
 *PML Chapter 11
 *IML Chapter 7.3, 7.7, 7.8
 
+'''Assignment'''
+* ex06 - due Dec 7 2016
+
 =Neural networks=
 '''Slides'''
 * [http://nbviewer.jupyter.org/github/1iyiwei/pyml/blob/master/code/ch12/ch12.ipynb ch12]
