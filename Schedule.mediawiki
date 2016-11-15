@@ -22,6 +22,10 @@
 | 9 || (Nov 4) Ensemble learning || (Nov 8) Regression analysis
 |-
 | 10 || (Nov 11) Regression analysis || (Nov 15) Clustering analysis
+|-
+| 11 || (Nov 18) Neural networks || (Nov 22) Neural networks
+|-
+| 12 || (Nov 25) Case study || (Nov 29) Case study
 |}
 
 
