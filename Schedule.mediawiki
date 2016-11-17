@@ -134,7 +134,7 @@ We refer to the following books along with additional resources.
 *IML Chapter 7.3, 7.7, 7.8
 
 '''Assignment'''
-* ex06 - due Dec 7 2016
+* ex06 - due Dec 14 2016
 
 =Neural networks=
 '''Slides'''
