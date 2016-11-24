@@ -25,7 +25,7 @@
 |-
 | 11 || (Nov 18) Neural networks || (Nov 22) Neural networks
 |-
-| 12 || (Nov 25) Case study || (Nov 29) Case study
+| 12 || (Nov 25) Neural networks || (Nov 29) Case study
 |}
 
 
