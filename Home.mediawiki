@@ -48,6 +48,7 @@ I personally would not enforce prerequisites, and believe the best way to judge 
 ** more math and theory
 * [https://www.microsoft.com/en-us/research/people/cmbishop/ Pattern Recognition and Machine Learning], by Christopher Bishop
 ** further reference
+* [[More]] beyond the basic stuff covered in the semester
 
 = [[Schedule]] =
 * [https://intranet.cs.hku.hk/csintranet/contents/timetable/tt1617-1.pdf CS timetable 2016 Autumn]
