@@ -2,8 +2,14 @@ Here are some recommended readings for those of you who would like to learn more
 
 Due to my field of study I naturally pick more from the graphics/interaction/vision fields, but these tend to be the most interesting.
 
+## CNN ##
+[Image style transfer using convolutional neural networks](https://www.google.com/search?q=Image+style+transfer+using+convolutional+neural+networks)
+CVPR 2016
+
+## GAN ##
+[cribbler: Controlling Deep Image Synthesis with Sketch and Color](http://scribbler.eye.gatech.edu/) 
+arxiv 2016
+
 ## RNN ##
 [Generating sequences with recurrent neural networks](https://arxiv.org/abs/1308.0850)
-Alex Graves
-arxiv
-
+arxiv 2013
