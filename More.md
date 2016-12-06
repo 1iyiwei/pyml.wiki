@@ -7,7 +7,7 @@ Due to my field of study I naturally pick more from the graphics/interaction/vis
 CVPR 2016
 
 ## GAN ##
-[cribbler: Controlling Deep Image Synthesis with Sketch and Color](http://scribbler.eye.gatech.edu/) 
+[Scribbler: Controlling Deep Image Synthesis with Sketch and Color](http://scribbler.eye.gatech.edu/) 
 arxiv 2016
 
 ## RNN ##
