@@ -1,0 +1,8 @@
+# Further Reading #
+
+Here are some recommended readings for those of you who would like to learn more after the semester.
+
+Due to my field of study I naturally pick more from the graphics/interaction/vision fields, but these tend to be the most interesting.
+
+## RNN ##
+Generating sequences with recurrent neural networks
